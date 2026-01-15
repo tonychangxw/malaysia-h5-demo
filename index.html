@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>马来西亚旅行指南 · H5 Demo</title>
+
+  <!-- 分享卡片（用于微信/QQ/微博等） -->
+  <meta name="title" content="马来西亚旅行指南 · H5 Demo">
+  <meta name="description" content="吉隆坡 × 兰卡威 × 槟城 · 7 日轻松玩转海岛、城市与美食的旅行指南。">
+  <meta property="og:title" content="马来西亚旅行指南 · 精选 7 日行程">
+  <meta property="og:description" content="海岛、城市、文化全覆盖：双子塔夜景、兰卡威跳岛、槟城美食街，一页看懂。">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"> <!-- 海滩图作为封面 -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta itemprop="image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop">
+  <meta name="theme-color" content="#00AEEF">
+
+  <style>
+    :root{
+      --brand:#00AEEF; --text:#222; --muted:#667085; --bg:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    .hero{position:relative;height:70vh;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center}
+    .hero::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;filter:brightness(.7)}
+    .hero-inner{position:relative;padding:0 20px}
+    h1{font-size:2.2rem;margin:0 0 6px;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+    .sub{color:#eaf7ff}
+    .cta{margin-top:16px;display:inline-block;padding:12px 18px;background:#fff;color:var(--brand);border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+
+    .section{padding:22px 16px}
+    .section h2{margin:0 0 10px;font-size:1.3rem}
+    .muted{color:var(--muted);font-size:.95rem}
+
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+    .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(2,6,23,.06);transition:transform .2s ease}
+    .card:active{transform:scale(.98)}
+    .card img{width:100%;height:110px;object-fit:cover;display:block}
+    .card .c{padding:10px 12px 12px}
+    .card h3{margin:0 0 4px;font-size:1rem}
+    .tag{display:inline-block;font-size:.75rem;color:var(--brand);background:rgba(0,174,239,.12);padding:2px 8px;border-radius:999px}
+
+    details{background:#f8fafc;border-radius:12px;padding:12px 14px;margin-top:12px}
+    summary{cursor:pointer;font-weight:600}
+
+    .footer{padding:28px 14px 60px;text-align:center;color:var(--muted);font-size:.9rem}
+
+    /* 简单入场动画 */
+    .fade{opacity:0;transform:translateY(16px);animation:fadeIn .8s ease forwards}
+    @keyframes fadeIn{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner fade">
+      <h1>马来西亚旅行指南</h1>
+      <div class="sub">吉隆坡 × 兰卡威 × 槟城 · 海岛 · 美食 · 文化</div>
+      <a class="cta" href="#plan">立即查看 7 日行程</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <h2>亮点速览</h2>
+    <div class="muted">一页看懂行程精华：城市夜景、跳岛日落、红树林生态与街区美食。</div>
+
+    <div class="cards">
+      <div class="card fade" style="animation-delay:.05s">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1200&auto=format&fit=crop" alt="吉隆坡">
+        <div class="c">
+          <h3>吉隆坡 · 城市地标</h3>
+          <span class="tag">双子塔｜阿罗街</span>
+        </div>
+      </div>
+      <div class="card fade" style="animation-delay:.15s">
+        <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?q=80&w=1200&auto=format&fit=crop" alt="兰卡威">
+        <div class="c">
+          <h3>兰卡威 · 海岛慢游</h3>
+          <span class="tag">跳岛｜浮潜｜日落</span>
+        </div>
+      </div>
+      <div class="card fade" style="animation-delay:.25s">
+        <img src="https://images.unsplash.com/photo-1544085311-11a028465b03?q=80&w=1200&auto=format&fit=crop" alt="槟城">
+        <div class="c">
+          <h3>槟城 · 文化与美食</h3>
+          <span class="tag">壁画街｜娘惹菜</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="plan" class="section">
+      <h2>7 日行程（简版）</h2>
+      <details open>
+        <summary>Day 1｜吉隆坡 · 抵达与夜景</summary>
+        <div class="muted">入住市中心，夜游 KLCC 与阿罗街夜市。</div>
+      </details>
+      <details>
+        <summary>Day 2｜黑风洞 · 清真寺 · KL Tower</summary>
+        <div class="muted">宗教文化与城市地标同框，建议晚餐选旋转餐厅。</div>
+      </details>
+      <details>
+        <summary>Day 3｜飞兰卡威 · 海滩日落</summary>
+        <div class="muted">下午航班抵达，晚间在 Chenang Beach 拍日落。</div>
+      </details>
+      <details>
+        <summary>Day 4｜跳岛一日 · 孕妇岛/湿米岛</summary>
+        <div class="muted">浮潜、玻璃底船与近海巡游任选，备好防晒。</div>
+      </details>
+      <details>
+        <summary>Day 5｜红树林探险 · 老鹰喂食</summary>
+        <div class="muted">乘船穿行红树林，观察生态与海上渔排。</div>
+      </details>
+      <details>
+        <summary>Day 6｜槟城 · 乔治城文化</summary>
+        <div class="muted">壁画街、升旗山、娘惹博物馆与市集美食。</div>
+      </details>
+      <details>
+        <summary>Day 7｜返程 · 轻松结束</summary>
+        <div class="muted">整理照片，带着南洋风味与回忆返程。</div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">© H5 Demo · Malaysia Trip</footer>
+
+  <script>
+    // 平滑滚动到锚点
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});});
+    });
+  </script>
+</body>
+</html>
