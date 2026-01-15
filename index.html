@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -5,15 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
   <title>马来西亚旅行指南 · H5 Demo</title>
 
-  <!-- 分享卡片（用于微信/QQ/微博等） -->
-  <meta name="title" content="马来西亚旅行指南 · H5 Demo">
-  <meta name="description" content="吉隆坡 × 兰卡威 × 槟城 · 7 日轻松玩转海岛、城市与美食的旅行指南。">
-  <meta property="og:title" content="马来西亚旅行指南 · 精选 7 日行程">
-  <meta property="og:description" content="海岛、城市、文化全覆盖：双子塔夜景、兰卡威跳岛、槟城美食街，一页看懂。">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"> <!-- 海滩图作为封面 -->
+  <!-- 微信 / QQ / 微博 分享卡片（已为你仓库定制） -->
+  <meta property="og:title" content="马来西亚旅行 DEMO｜7 日轻松自由行">
+  <meta property="og:description" content="这是一个用于测试的微信分享卡片 Demo，包含自定义标题、描述和封面图。点击打开查看效果！">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"> 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
+  <meta property="og:url" content="https://tonychangxw.github.io/malaysia-h5-demo/">
   <meta itemprop="image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop">
+  <meta name="description" content="马来西亚旅行 H5 测试 Demo，用于测试微信分享卡片效果。">
   <meta name="theme-color" content="#00AEEF">
 
   <style>
@@ -57,7 +57,7 @@
     <div class="hero-inner fade">
       <h1>马来西亚旅行指南</h1>
       <div class="sub">吉隆坡 × 兰卡威 × 槟城 · 海岛 · 美食 · 文化</div>
-      <a class="cta" href="#plan">立即查看 7 日行程</a>
+      #plan立即查看 7 日行程</a>
     </div>
   </header>
 
@@ -67,21 +67,21 @@
 
     <div class="cards">
       <div class="card fade" style="animation-delay:.05s">
-        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1200&auto=format&fit=crop" alt="吉隆坡">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f&w=1200&auto=format&fit=crop
         <div class="c">
           <h3>吉隆坡 · 城市地标</h3>
           <span class="tag">双子塔｜阿罗街</span>
         </div>
       </div>
       <div class="card fade" style="animation-delay:.15s">
-        <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?q=80&w=1200&auto=format&fit=crop" alt="兰卡威">
+        <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?q=auto=format&fit=crop
         <div class="c">
           <h3>兰卡威 · 海岛慢游</h3>
           <span class="tag">跳岛｜浮潜｜日落</span>
         </div>
       </div>
       <div class="card fade" style="animation-delay:.25s">
-        <img src="https://images.unsplash.com/photo-1544085311-11a028465b03?q=80&w=1200&auto=format&fit=crop" alt="槟城">
+        https://images.unsplash.com/photo-1544085311-11a028465b03?q=80&w=1200&auto=format&fit=crop
         <div class="c">
           <h3>槟城 · 文化与美食</h3>
           <span class="tag">壁画街｜娘惹菜</span>
@@ -127,7 +127,12 @@
   <script>
     // 平滑滚动到锚点
     document.querySelectorAll('a[href^="#"]').forEach(a=>{
-      a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});});
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id=a.getAttribute('href').slice(1);
+        const el=document.getElementById(id);
+        if(el)el.scrollIntoView({behavior:'smooth'});
+      });
     });
   </script>
 </body>
